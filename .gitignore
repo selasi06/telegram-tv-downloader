@@ -1,0 +1,30 @@
+# Secrets and Configuration
+config.json
+.env
+.env.*
+
+# Telegram Session and Ledger Files
+*.session
+*.session-journal
+download_history.json
+
+# Media Storage and Staging Folders
+downloads/
+staging/
+media/
+*.mkv
+*.mp4
+*.avi
+
+# Logs
+*.log
+wifi-watchdog.log
+
+# Python Environment and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/

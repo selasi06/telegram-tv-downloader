@@ -1,0 +1,15 @@
+{
+  "api_id": 12345678,
+  "api_hash": "0123456789abcdef0123456789abcdef",
+  "channel": -1001234567890,
+  "hotspot_ssid": "MyMobileHotspot",
+  "hotspot_ssids": [
+    "MyMobileHotspot",
+    "Secondary_Hotspot"
+  ],
+  "target_dir": "./downloads/staging",
+  "tv_root": "./media/TV Series",
+  "movies_root": "./media/Movies",
+  "session_path": "telegram_session",
+  "history_path": "download_history.json"
+}

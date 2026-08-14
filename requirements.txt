@@ -1,0 +1,4 @@
+telethon>=1.36.0
+tgcrypto>=1.2.5
+FastTelethonhelper>=1.0.3
+cryptg>=0.4.0
